@@ -14,7 +14,7 @@ We're excited that you're considering contributing to the W&B Q&A Chatbot! Your 
 
 2. **Feature Requests**: If you have an idea for a new feature or improvement, please open an issue on GitHub with a detailed explanation of the feature, its benefits, and any proposed implementation details.
 
-3. **Code Contributions**: If you'd like to contribute code directly, follow these steps:
+3. **Code Contributions**: The following steps apply only to authorized repository collaborators. For bug reports or feature requests, use [GitHub Issues](https://github.com/wandb/wandbot/issues).
 
    - Make sure you've set up the development environment as described above.
    - Create a new branch for your feature or bugfix. Use a descriptive branch name, such as `feature/new-feature` or `bugfix/issue-123`.
